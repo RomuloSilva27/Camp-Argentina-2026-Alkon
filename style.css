@@ -1,0 +1,178 @@
+/* CSS customizado para detalhes específicos do design */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+}
+h1, h2, h3, .font-display {
+    font-family: 'Anton', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.font-bebas {
+    font-family: 'Bebas Neue', sans-serif;
+}
+/* CORES DA MARCA */
+.bg-brand-blue {
+    background-color: #2B4B82; /* Azul principal */
+}
+.text-brand-blue {
+    color: #2B4B82;
+}
+.bg-brand-green {
+    background-color: #89AF29; /* Verde principal */
+}
+.text-brand-green {
+    color: #C1FF72; /* Verde neon para o slogan */
+}
+.border-brand-green {
+    border-color: #89AF29;
+}
+.bg-card-white {
+    background-color: #FEFEFE; /* Branco principal */
+}
+.nav-link {
+    padding: 0.75rem 1rem;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.25rem;
+    transition: background-color 0.3s, color 0.3s;
+    border-bottom: 4px solid transparent;
+}
+.nav-link.active, .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: #89AF29; /* Verde da marca */
+}
+.crest {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 1.2rem;
+    color: white;
+    background-color: #2B4B82; /* Azul da marca */
+    border: 3px solid #fff; /* Borda padrão */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+/* Estilo para o líder */
+.leader-crest {
+    border-color: #FFD700; /* Cor dourada */
+    box-shadow: 0 0 10px #FFD700, 0 2px 4px rgba(0,0,0,0.2); /* Brilho dourado + sombra original */
+}
+.page {
+    display: none;
+}
+.page.active {
+    display: block;
+}
+/* Estilo para a borda em degradê */
+.champion-border-gradient {
+    border-width: 4px;
+    border-style: solid;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(45deg, #FFD700, #FDB813, #FFA500);
+}
+
+/* Estilos para o vídeo de fundo do cabeçalho */
+.header-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(43, 75, 130, 0.7); /* Azul da marca com 70% de opacidade */
+    z-index: 2;
+}
+
+.header-content {
+    position: relative;
+    z-index: 3;
+}
+
+/* ===== ESTILOS DO NOVO PRELOADER IMPRESSIONANTE ===== */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: #2B4B82; /* Fundo azul da marca */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.75s ease, visibility 0.75s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.preloader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.preloader-icon {
+    font-size: 4rem; /* Tamanho da bola */
+    color: #FEFEFE; /* Cor da bola */
+    animation: bounce 1.2s cubic-bezier(0.5, 0.05, 1, 0.5) infinite;
+}
+
+.preloader-shadow {
+    width: 50px;
+    height: 8px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    margin-top: 20px;
+    animation: shadow-size 1.2s cubic-bezier(0.5, 0.05, 1, 0.5) infinite;
+}
+
+.preloader-text {
+    margin-top: 20px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: #C1FF72; /* Verde neon da marca */
+    letter-spacing: 2px;
+}
+
+/* Animação da bola quicando */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+    50% {
+        transform: translateY(-60px) rotate(180deg);
+    }
+}
+
+/* Animação da sombra */
+@keyframes shadow-size {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(0.6);
+        opacity: 0.5;
+    }
+}
+

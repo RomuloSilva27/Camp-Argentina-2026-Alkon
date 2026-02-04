@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeonato Comercial Alkon 2026</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+<div id="preloader">
+    <div class="preloader-content">
+        <div class="preloader-icon">
+            <i class="fas fa-futbol"></i>
+        </div>
+        <div class="preloader-shadow"></div>
+        <p class="preloader-text">Bienvenidos</p>
+    </div>
+</div>
+
+    <header class="text-white shadow-lg relative overflow-hidden bg-brand-blue">
+        <video autoplay loop muted playsinline class="header-video">
+            <source src="./videos/buenos-video.mp4" type="video/mp4">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="header-overlay"></div>
+        <div class="container mx-auto px-4 py-6 text-center header-content">
+            <h1 class="text-4xl md:text-6xl font-display">Campeonato Comercial Alkon 2026</h1>
+            <p class="mt-2 text-lg md:text-xl font-bebas text-brand-green">Quem vai viajar para Buenos Aires com um Acompanhante ?</p>
+        </div>
+    </header>
+
+<nav class="bg-gray-800 sticky top-0 z-50 shadow-md">
+    <div class="container mx-auto py-2">
+        <div class="grid grid-cols-3 gap-y-2 sm:flex sm:justify-center sm:flex-wrap">
+            <a href="#home" class="nav-link active text-center" data-page="home">Página Principal</a>
+            <a href="#table" class="nav-link text-center" data-page="table">Tabela Completa</a>
+            <a href="#monthly-tables" class="nav-link text-center" data-page="monthly-tables">Tabelas Mês/Mês</a>
+            <a href="#scorers" class="nav-link text-center" data-page="scorers">Destaques</a>
+            <a href="#rules" class="nav-link text-center" data-page="rules">Regulamento</a>
+            <a href="#awards" class="nav-link text-center" data-page="awards">Premiação</a>
+        </div>
+    </div>
+</nav>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <div id="home" class="page active">
+            <div class="flex flex-col gap-8">
+                <div class="bg-card-white p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-4 text-center">Destaques do Último Mês</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <p class="font-bold text-lg">Everton</p>
+                            <p class="text-3xl font-bebas text-gray-500">62,53 Pts</p>
+                            <p class="text-sm text-gray-600">Início da Rodada</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <p class="font-bold text-lg">Anderson</p>
+                            <p class="text-3xl font-bebas text-gray-500">60,03 Pts</p>
+                            <p class="text-sm text-gray-600">Início da Rodada</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <p class="font-bold text-lg">Viviane</p>
+                            <p class="text-3xl font-bebas text-gray-500">51,60 Pts</p>
+                            <p class="text-sm text-gray-600">Início da Rodada</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-4">NOTÍCIAS DO CAMPO</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">GOLAÇO DE PLACA!</h4>
+                            <p>Everton começa a todo vapor e se torna o líder do campeonato em Janeiro.</p>
+                        </div>
+                        <div class="pt-4 border-t mt-4">
+                            <h4 class="font-bold text-lg">NA COLA</h4>
+                            <p>Anderson superou a meta e colocou produto novo em cliente ativo. Promete tomar a liderança.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-4">Metas em Litros por Representante</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-3 text-gray-700">
+                        <p><strong>Aécio:</strong> 2.260 L</p>
+                        <p><strong>Airton:</strong> 20.160 L</p>
+                        <p><strong>Anderson:</strong> 17.000 L</p>
+                        <p><strong>Esequiel:</strong> 30.000 L</p>
+                        <p><strong>Everton:</strong> 11.994 L</p>
+                        <p><strong>Fernando:</strong> 12.000 L</p>
+                        <p><strong>Giovanni:</strong> 31.600 L</p>
+                        <p><strong>Luiz:</strong> 48.630 L</p>
+                        <p><strong>Michael:</strong> 7.800 L</p>
+                        <p><strong>Reinaldo:</strong> 2.280 L</p>
+                        <p><strong>Viviane:</strong> 1.551 L</p>
+                        <p><strong>Welter:</strong> 3.500 L</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="table" class="page">
+             <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                <div class="bg-brand-green p-4 text-center">
+                    <h2 class="text-3xl font-display text-white">Campeonato Comercial - Tiro Curto</h2>
+                </div>
+                <div class="p-4">
+                    <div class="flex flex-wrap items-center justify-center space-x-4 text-sm">
+                        <div class="flex items-center"><i class="fas fa-crown text-yellow-500 mr-2"></i> Líder</div>
+                        <div class="flex items-center"><span class="w-4 h-4 bg-brand-blue rounded-full mr-2"></span> Bom desempenho</div>
+                        <div class="flex items-center"><span class="w-4 h-4 bg-yellow-400 rounded-full mr-2"></span> Zona de Alerta</div>
+                        <div class="flex items-center"><span class="w-4 h-4 bg-red-500 rounded-full mr-2"></span> Zona de Risco</div>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-200 font-bold">
+                            <tr>
+                                <th class="p-3 text-center">Pos</th>
+                                <th class="p-3">Vendedor</th>
+                                <th class="p-3 text-center" title="Pontos">P</th>
+                                <th class="p-3 text-center" title="Superação da Meta Mensal">SMM</th>
+                                <th class="p-3 text-center" title="Visita Comercial Técnica/Teste">VCT</th>
+                                <th class="p-3 text-center" title="Abertura de Novos Clientes">ANC</th>
+                                <th class="p-3 text-center" title="Novos Produtos em Clientes Ativos">NPCA</th>
+                                <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                <th class="p-3 text-center" title="Erros no Relatório de Faturamento">ERF</th>
+                            </tr>
+                        </thead>
+                        <tbody id="full-table-body"></tbody>
+                    </table>
+                </div>
+                <div class="p-4 mt-2 border-t bg-gray-50">
+                    <h4 class="font-bold text-md mb-3 text-brand-blue text-center">Legenda das Colunas</h4>
+                    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-600">
+                        <p><strong>P:</strong> Pontos</p>
+                        <p><strong>SMM:</strong> Superação da Meta Mensal</p>
+                        <p><strong>VCT:</strong> Visita Comercial Técnica/Teste</p>
+                        <p><strong>ANC:</strong> Abertura de Novos Clientes</p>
+                        <p><strong>NPCA:</strong> Novos Produtos em Clientes Ativos</p>
+                        <p><strong>PROSP:</strong> PROSPECÇÃO</p>
+                        <p><strong>ERF:</strong> Erros no Relatório de Faturamento</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="monthly-tables" class="page">
+            <div class="space-y-12">
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Janeiro</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="january-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Fevereiro</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                             <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="february-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Março</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                             <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="march-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Abril</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                             <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="april-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Maio</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                             <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="may-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-card-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="bg-gray-700 p-4 text-center">
+                        <h2 class="text-3xl font-display text-white">Junho</h2>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                             <thead class="bg-gray-200 font-bold">
+                                <tr>
+                                    <th class="p-3 text-center">Pos</th>
+                                    <th class="p-3">Vendedor</th>
+                                    <th class="p-3 text-center" title="Pontos">P</th>
+                                    <th class="p-3 text-center" title="Superou Meta do Mês">SMM</th>
+                                    <th class="p-3 text-center" title="Vendas na Carteira Total">VCT</th>
+                                    <th class="p-3 text-center" title="Atingiu Novos Clientes">ANC</th>
+                                    <th class="p-3 text-center" title="Nº Pedidos com Aproveitamento">NPCA</th>
+                                    <th class="p-3 text-center" title="Prospecção">PROSP</th>
+                                    <th class="p-3 text-center" title="Eficiência em Reuniões Fechadas">ERF</th>
+                                </tr>
+                            </thead>
+                            <tbody id="june-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+
+        <div id="scorers" class="page">
+            <div class="bg-card-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-6 text-center">Destaques do Campeonato</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-bebas text-center mb-4"><i class="fas fa-bomb mr-2"></i>ARTILHEIROS (Litros Vendidos)</h3>
+                        <div id="top-sellers-list" class="space-y-3"></div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bebas text-center mb-4"><i class="fas fa-user-plus mr-2"></i>CONQUISTADORES (Clientes Novos)</h3>
+                        <div id="top-new-clients-list" class="space-y-3"></div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bebas text-center mb-4"><i class="fas fa-running mr-2"></i>PERNAS DE AÇO (Visitas Realizadas)</h3>
+                        <div id="top-visits-list" class="space-y-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="rules" class="page">
+            <div class="bg-card-white rounded-lg shadow-lg p-6 md:p-8 prose max-w-none">
+                <h2 class="text-3xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-6">Regras Gerais</h2>
+                
+                <ul class="list-disc space-y-3">
+                    <li>O representante que informar uma visita teste que nunca existiu será excluído do programa.</li>
+                    <li>O não comprimento das metas de volume por 3 meses consecutivos acarretará na perda de 13 pontos a partir do mês que completar os 3 meses sem bater meta!</li>
+                    <li>Todas as pontuações são válidas a partir do primeiro dia útil do mês de início do torneio!</li>
+                    <li>Só é considerado visita apenas os dados alimentados dentro do Acedata, e o mesmo vale para prospecção quando ainda é contato!</li>
+                    <li>Para cada planejamento de visita que não estiver com o status atualizado após visita, semanalmente, a mesma não será contabilizada para a pontuação.</li>
+                    <li>Se o cliente novo fizer um pedido para teste e dentro de 30 dias fizer um pedido normal, os litros serão contabilizados e o de teste será retirado.</li>
+                    <li>Em caso de empate no final do campeonato o primeiro critério de desempate será as metas batidas e o segundo maior número de clientes novos.</li>
+                    <li>A cada erro no relatório de faturamento se perde 1 ponto do total.</li>
+                </ul>
+
+                <h3 class="mt-8 text-xl">Novas Regras:</h3>
+                <ol class="list-decimal space-y-3 pl-5">
+                    <li>Para cada planejamento de visita errado, incompleto ou subjetivo julgado pelos organizadores não será pontuado.</li>
+                    <li>No preenchimento do planejamento de visitas, quando se adicionar o status (visita de manutenção/visita de apresentação/visita teste) é obrigatório adicionar nas observações:
+                        <ul class="list-disc space-y-2 pl-5 mt-2">
+                            <li><b>A) Visita de Teste:</b> Nome de quem recebeu para teste, nome do(s) produto(s) e contato de quem te recebeu.</li>
+                            <li><b>B) Visita de manutenção:</b> Nome de quem o recebeu, contato, o processo revisado ou o produto a ser colocado.</li>
+                            <li><b>C) Visita de apresentação:</b> Nome de quem o recebeu, contato e contexto da visita completa.</li>
+                        </ul>
+                    </li>
+                    <li>O não cumprimento da meta individual estipulada no período do torneio que será de 01/01/2026 a 30/06/2026 acarretará na desclassificação automaticamente, independente da posição do participante na tabela.
+                        
+                    </li>
+                    <li>A meta em grupo no período do campeonato a respeito do volume de vendas será 1.310.308 milhão de litros (Dividindo por 6 meses a média mensal necessária é de 218.384,667 mil litros).
+                        <p class="pl-5 mt-1"><b>A)</b> Para ser pago o prêmio ao primeiro colocado será necessário o grupo atingir pelo menos 80% da meta em grupo (1.048.246,4 milhão de litros em 6 meses). Caso o grupo não atinja essa meta o premio não será pago ao ganhador.</p>
+                    </li>
+                </ol>
+
+                <h2 class="text-3xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-6 mt-12">Sistema de Pontuação</h2>
+                
+                <h3 class="text-xl">Classificação de pesos:</h3>
+                <ul class="list-none space-y-2">
+                    <li><b>Peso 4:</b> Extremamente importante para a Alkon (Bater meta)</li>
+                    <li><b>Peso 3:</b> Importante para a Alkon (Produto novo em cliente ativo)</li>
+                    <li><b>Peso 2:</b> Primordial (Abertura de novos clientes, Visita Concretizada)</li>
+                    <li><b>Peso 1:</b> Relevante (Prospecção) </li>
+                </ul>
+
+                <div class="mt-8 space-y-6">
+                    <div>
+                        <h4 class="font-bold">Prospecção (peso 1) META 30 (100%)</h4>
+                        <p><b>Subcritério:</b> Até 8 ou igual a 8 (5%) - De 9 a 20 (35%) De 21 a 30 (60%).</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Visita de Apresentação/Manutenção/Teste (peso 2) META: 15 visitas (100%)</h4>
+                        <p><b>Subcritério:</b> Até 5 visitas (5%) - De 6 a 10 visitas (25%) De 11 a 15 visitas (70%)</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Abertura de Novos Clientes (peso 2) META 1000 Litros (100%)</h4>
+                        <p><b>Subcritério:</b> Até 200 LT (2%) - De 201 a 500 LT (15%) - De 501 a 999 LT (25%) Igual a 1000 LT ou a cima 58%.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Produto novo em cliente ativo (peso 3) META 4 (100%)</h4>
+                        <p><b>Subcritério:</b> 1 Produto (15%) 2 Produtos (20%) 3 Produtos (26%) 4 Produtos (39%).</p>
+                    </div>
+                     <div>
+                        <h4 class="font-bold">Meta Individual (peso 4) (100%)</h4>
+                        <p><b>Subcritério:</b> Proprorcional ao número realizado em relação a meta.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="awards" class="page">
+            <div class="bg-card-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-display text-brand-blue border-b-4 border-brand-green pb-2 mb-6 text-center">Grande Prêmio</h2>
+                <div class="flex justify-center p-4">
+                    <div class="champion-border-gradient rounded-lg p-4 text-center bg-gray-50 shadow-xl max-w-sm">
+                        <i class="fas fa-trophy text-7xl text-yellow-400 mb-4"></i>
+                        <h3 class="text-2xl font-display">CAMPEÃO</h3>
+                        <p class="font-bold text-lg">Viagem para Buenos Aires!</p>
+                        <img src="./img/buenosaires-foto.jpg" alt="[Imagem de Buenos Aires]" class="w-full h-40 object-cover rounded-md my-4">
+                        <p>+ Troféu e Medalha</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-8">
+        <div class="container mx-auto p-4 text-center text-sm">
+                        <p class="copyright-text">
+                &copy; <span id="current-year"></span> Alkon. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    </div>
+</div>
+</body>
+</html>
